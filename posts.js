@@ -1,6 +1,16 @@
 // 날짜 목록 데이터 — tools/add_post.py 가 자동으로 갱신합니다.
 window.POSTS = [
   {
+    "date": "2026-12-05",
+    "title": "오늘의 영어표현 10",
+    "count": 10,
+    "preview": [
+      "Let&#x27;s unpack that",
+      "Who&#x27;s the decision maker here?",
+      "Let&#x27;s ship a thin slice first"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "오늘의 영어표현 10",
     "count": 10,
